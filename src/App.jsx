@@ -53,7 +53,7 @@ function App() {
       </div>
       <div>
 <h1 className='font-bold mb-6'>Online Payment </h1>
-    <p className='font-thin w-56'>We currently accept all kind of payments  </p>
+    <p className='font-thin w-56'>We currently accept all kind of payments cash/Online  </p>
      <button className='border border-[#AF7452] pt-2 pb-2 pl-5 pr-5 mt-4'>Pay Now </button>
       </div>
     </section>
